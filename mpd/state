@@ -2,8 +2,8 @@ sw_volume: 26
 audio_device_state:1:PipeWire Sound Server
 audio_device_state:1:Visualizer FIFO
 state: pause
-current: 51
-time: 103.382
+current: 14
+time: 44.94
 random: 0
 repeat: 1
 single: 0
