@@ -19,18 +19,22 @@
         orientation: Bottom,
 		bar_color: Rows([
             "blue",
- 
-            "light_blue",
+            "blue",
  
             "cyan",
+            "cyan",
 
-            "white",
+			"light_blue",
+            "light_blue",
+
+            "light_cyan",
+            "light_cyan",
         ]),
         
     ),
     highlighted_item_style: (fg: "blue", modifiers: "Bold"),
     current_item_style: (fg: "black", bg: "blue", modifiers: "Bold"),
-    borders_style: (fg: "blue"),
+    borders_style: (fg: "dark_gray"),
     highlight_border_style: (fg: "blue"),
     symbols: (
         song: " ",
@@ -96,31 +100,31 @@
     ],
     song_table_format: [
         (
-            prop: (kind: Property(Artist),
-                default: (kind: Text("Unknown"))
+            prop: (kind: Property(Artist), style: (fg: "blue", modifiers: "Bold"),
+                default: (kind: Text("Unknown"), style: (fg: "blue", modifiers: "Bold"))
             ),
-            label_prop: (kind: Text("Artist")),
+            label_prop: (kind: Text("Artist"), style: (fg: "blue")),
             width: "20%",
         ),
         (
-            prop: (kind: Property(Title),
-                default: (kind: Text("Unknown"))
+            prop: (kind: Property(Title), style: (fg: "light_cyan"),
+                default: (kind: Text("Unknown"), style: (fg: "light_cyan"))
             ),
-            label_prop: (kind: Text("Title")),
+            label_prop: (kind: Text("Title"), style: (fg: "light_cyan")),
             width: "35%",
         ),
         (
-            prop: (kind: Property(Album), style: (fg: "white"),
-                default: (kind: Text("Unknown Album"), style: (fg: "white"))
+            prop: (kind: Property(Album), style: (fg: "light_blue"),
+                default: (kind: Text("Unknown Album"), style: (fg: "light_blue"))
             ),
-            label_prop: (kind: Text("Album")),
+            label_prop: (kind: Text("Album"), style: (fg: "light_blue")),
             width: "30%",
         ),
         (
-            prop: (kind: Property(Duration),
-                default: (kind: Text("-"))
+            prop: (kind: Property(Duration), style: (fg: "gray"),
+                default: (kind: Text("-"), style: (fg: "gray"))
             ),
-            label_prop: (kind: Text("Duration")),
+            label_prop: (kind: Text("Duration"), style: (fg: "gray")),
             width: "15%",
             alignment: Right,
         ),
@@ -179,11 +183,16 @@
                             size: "100%",
                             borders: "TOP | BOTTOM | RIGHT",
                             border_symbols: Rounded,
-                            border_title: [(kind: Text(" ")), (kind: Property(Status(QueueLength()))), (kind: Text(" songs / ")), (kind: Property(Status(QueueTimeTotal()))), (kind: Text(" total time "))],
+                            border_title: [
+                                (kind: Text(" ")),
+                                (kind: Property(Status(QueueLength())), style: (fg: "cyan", modifiers: "Bold")),
+                                (kind: Text(" songs / "), style: (fg: "cyan")),
+                                (kind: Property(Status(QueueTimeTotal())), style: (fg: "cyan", modifiers: "Bold")),
+                                (kind: Text(" total time "), style: (fg: "cyan")),
+                            ],
                             border_title_alignment: Right,
                             pane: Component("progress_bar"),
-                        ),
-                    ]
+                        ),                    ]
                 ),
             ),
         ],

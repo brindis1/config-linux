@@ -13,6 +13,11 @@ use = "ndtoan96/ouch"
 rev = "596b666"
 hash = "c2f4f4aca257dcceafa9e3b828dbf1c9"
 
+[[plugin.deps]]
+use = "boydaihungst/mediainfo"
+rev = "f6e4760"
+hash = "45f41d67cf4a0b0943c590a9dfd67b85"
+
 [[flavor.deps]]
 use = "matt-dong-123/base16"
 rev = "ed79352"
