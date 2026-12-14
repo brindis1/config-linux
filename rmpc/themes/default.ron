@@ -13,24 +13,23 @@
     preview_label_style: (fg: "yellow"),
     preview_metadata_group_style: (fg: "yellow", modifiers: "Bold"),
 	cava: (
-        bar_symbols: ['▄'],
-		bar_width: 1,
+        bar_symbols: ['⡀', '⡄', '⡆', '⡇', '⣇', '⣧', '⣷', '⣿'],
+        bar_width: 1,
         bar_spacing: 1,
         orientation: Bottom,
-		bar_color: Rows([
-            "blue",
-            "blue",
- 
+        bar_color: Rows([
             "cyan",
             "cyan",
 
-			"light_blue",
-            "light_blue",
+			"green",
+            "green",
+            
+			"yellow",
+			"yellow",
 
-            "light_cyan",
-            "light_cyan",
+            "red",
+            "red",
         ]),
-        
     ),
     highlighted_item_style: (fg: "blue", modifiers: "Bold"),
     current_item_style: (fg: "black", bg: "blue", modifiers: "Bold"),
@@ -63,14 +62,14 @@
         trace: (fg: "magenta", bg: "black"),
     ),
     progress_bar: (
-        symbols: ["█", "█", "█", " ", "█"],
+	symbols: ["[", "⠶", "⣿", "⠶", "]"],
         track_style: None,
-        elapsed_style: (fg: "blue"),
+        elapsed_style: (fg: "light_blue"),
         thumb_style: (fg: "blue"),
         use_track_when_empty: true,
     ),
     scrollbar: (
-        symbols: ["│", "█", "▲", "▼"],
+        symbols: ["│", "⣿", "▲", "▼"],
         track_style: (),
         ends_style: (),
         thumb_style: (fg: "blue"),
@@ -215,7 +214,7 @@
             direction: Horizontal,
             panes: [
                 (size: "1", pane: Pane(Property(content: [(kind: Text(""))]))),
-                (size: "100%", pane: Pane(Volume(kind: Slider(symbols: (start: None, filled: "─", thumb: "●", track: "─", end: None))))),
+                (size: "100%", pane: Pane(Volume(kind: Slider(symbols: (start: None, filled: "⠶", thumb: "⣿", track: "⠶", end: None))))),
                 (size: "3", pane: Pane(Property(content: [(kind: Property(Status(Volume)), style: (fg: "blue"))], align: Right))),
                 (size: "2", pane: Pane(Property(content: [(kind: Text("%"), style: (fg: "blue"))]))),
             ]
@@ -231,10 +230,11 @@
         )),
         "artist_and_album": Pane(Property(
             content: [
-                (kind: Property(Song(Artist)), style: (fg: "cyan", modifiers: "Bold"),
-                    default: (kind: Text("Unknown"), style: (fg: "cyan", modifiers: "Bold"))),
+                (kind: Property(Song(Artist)), style: (fg: "blue", modifiers: "Bold"),
+                    default: (kind: Text("Unknown"), style: (fg: "blue", modifiers: "Bold"))),
                 (kind: Text(" - ")),
-                (kind: Property(Song(Album)), default: (kind: Text("Unknown Album"))),
+                (kind: Property(Song(Album)), style: (fg: "light_cyan", modifiers: "Bold"),
+					default: (kind: Text("Unknown Album"))),
             ], align: Center, scroll_speed: 1
         )),
         "states": Split(

@@ -1,9 +1,9 @@
-sw_volume: 33
+sw_volume: 30
 audio_device_state:1:PipeWire Sound Server
 audio_device_state:1:Visualizer FIFO
-state: pause
-current: 4
-time: 85.806
+state: play
+current: 28
+time: 120.206
 random: 0
 repeat: 1
 single: 0
@@ -13,25 +13,133 @@ mixrampdb: 0
 mixrampdelay: -1
 lastloadedplaylist: 
 playlist_begin
-0:Ecco2k/Beauty Sleep/01 Play Em Like Atari [intro].mp3
-1:Ecco2k/Beauty Sleep/02 s_o to my stalkers.mp3
-2:Ecco2k/Beauty Sleep/03 perfectCondition((GENUINE)).mp3
-3:Ecco2k/Beauty Sleep/04 I'm Alright.mp3
-4:Ecco2k/Beauty Sleep/05 Forever United _ ICE-POP.mp3
-5:Ecco2k/Beauty Sleep/06 [zzzZ] XxPosed.mp3
-6:Ecco2k/Beauty Sleep/07 I'm Gone.mp3
-7:Ecco2k/Beauty Sleep/08 perfectlyStill [gemStone1].mp3
-8:Ecco2k/Beauty Sleep/09 guardianAngels [HARMONY1].mp3
-9:Ecco2k/Beauty Sleep/10 guardianAngels((NATU)).mp3
-10:Ecco2k/Beauty Sleep/11 Black Boy.mp3
-11:Ecco2k/Beauty Sleep/12 AAA Powerline.mp3
-12:Ecco2k/Beauty Sleep/13 beautySleep.mp3
-13:Ecco2k/Beauty Sleep/14 Mirage.mp3
-14:Ecco2k/Beauty Sleep/15 HOLDMEDOWNLIKEGRAVITY.mp3
-15:Ecco2k/Beauty Sleep/16 Stalker.mp3
-16:Ecco2k/Beauty Sleep/17 - Ecco2k - 1st Crush [Antifreeze].mp3
-17:Ecco2k/Beauty Sleep/18 - Ecco2k - 3rd Crush [Crush Resist].mp3
-18:Ecco2k/Beauty Sleep/19 - Ecco2k - 7th Crush [First Kiss].mp3
-19:Ecco2k/Beauty Sleep/20 vHappily Ever After.mp3
-20:Ecco2k/Beauty Sleep/21 syndaflod [outro ].mp3
+0:Bladee/Bladeecity [bootleg compilation]/1.01. Bladee - Tony Hawk (ft. Malcolm Sex).mp3
+1:Bladee/Bladeecity [bootleg compilation]/1.02. Bladee - Always High.mp3
+2:Bladee/Bladeecity [bootleg compilation]/1.03. Bladee - Oxygen.mp3
+3:Bladee/Bladeecity [bootleg compilation]/1.04. Bladee - Smoke In My Eyes (ft. Thaiboy Digital).mp3
+4:Bladee/Bladeecity [bootleg compilation]/1.05. Bladee - Carwash.mp3
+5:Bladee/Bladeecity [bootleg compilation]/1.06. Bladee - Im Lost (ft. Thaiboy Digital).mp3
+6:Bladee/Bladeecity [bootleg compilation]/1.07. Bladee - Bleach (ft. ECCO2K).mp3
+7:Bladee/Bladeecity [bootleg compilation]/1.08. Bladee - I Will Make You Bleed (ft. Thaiboy Digital).mp3
+8:Bladee/Bladeecity [bootleg compilation]/1.09. Bladee - Evil Bladee Ambience.mp3
+9:Bladee/Bladeecity [bootleg compilation]/1.10. Bladee - Tofu Golem.mp3
+10:Bladee/Bladeecity [bootleg compilation]/1.11. Bladee - Magical Emperor Sacred Ricefield.mp3
+11:Bladee/Bladeecity [bootleg compilation]/1.12. Bladee - Dog Village.mp3
+12:Bladee/Bladeecity [bootleg compilation]/1.13. Bladee - My Magic Is Strong.mp3
+13:Bladee/Bladeecity [bootleg compilation]/1.14. Bladee - Sleep.mp3
+14:Bladee/Bladeecity [bootleg compilation]/1.15. Bladee - Bladeecity (ft. Yung Lean).mp3
+15:Bladee/Bladeecity [bootleg compilation]/1.16. Bladee - Chainsaw.mp3
+16:Bladee/Bladeecity [bootleg compilation]/1.17. Bladee - bladee commercial Pt.1.0 (gravity boys) #shieldgang.mp3
+17:Bladee/Bladeecity [bootleg compilation]/1.18. Bladee - Ghost Hands.mp3
+18:Bladee/Bladeecity [bootleg compilation]/1.19. Bladee - Crushed.mp3
+19:Bladee/Bladeecity [bootleg compilation]/1.20. Bladee - Beautiful.mp3
+20:Bladee/Bladeecity [bootleg compilation]/1.21. Bladee - Jewelry.mp3
+21:Bladee/Bladeecity [bootleg compilation]/1.22. Bladee - Cash In My Jeans.mp3
+22:Bladee/Bladeecity [bootleg compilation]/1.23. Bladee - 2beloved.mp3
+23:Bladee/Bladeecity [bootleg compilation]/1.24. Bladee - Unloveable (Snippet).mp3
+24:Bladee/Bladeecity [bootleg compilation]/1.25. Bladee - Dragonfly.mp3
+25:Bladee/Bladeecity [bootleg compilation]/1.26. Bladee - Subaru.mp3
+26:Bladee/Bladeecity [bootleg compilation]/1.27. Bladee - Blood Rain (ft. Yung Lean).mp3
+27:Bladee/Bladeecity [bootleg compilation]/1.28. Bladee - old swedish hardcore punk.mp3
+28:Bladee/Bladeecity [bootleg compilation]/1.29. Bladee - Into Dust.mp3
+29:Bladee/Bladeecity [bootleg compilation]/1.30. Bladee - Reborn.mp3
+30:Bladee/Bladeecity [bootleg compilation]/1.31. Bladee - Everything Can Go (Live).mp3
+31:Bladee/Bladeecity [bootleg compilation]/1.32. Bladee - X o n u (ft. Thaiboy Digital and Yung Lean).mp3
+32:Bladee/Bladeecity [bootleg compilation]/1.33. Bladee - 7-Eleven.mp3
+33:Bladee/Bladeecity [bootleg compilation]/1-33 Friday Nite (feat. Black Kray).mp3
+34:Bladee/Bladeecity [bootleg compilation]/1.34. Bladee - Show U.mp3
+35:Bladee/Bladeecity [bootleg compilation]/1.35. Bladee - 4am.mp3
+36:Bladee/Bladeecity [bootleg compilation]/1.36. Bladee - Friday Nite (ft. Black Kray).mp3
+37:Bladee/Bladeecity [bootleg compilation]/1.37. Bladee - Like A Virgin.mp3
+38:Bladee/Bladeecity [bootleg compilation]/1.38. Bladee - Creepin (ft. Yung Lean).mp3
+39:Bladee/Bladeecity [bootleg compilation]/1.39. Bladee - Rain Check.mp3
+40:Bladee/Bladeecity [bootleg compilation]/1.40. Bladee - Psycho (ft. Adamn Killa).mp3
+41:Bladee/Bladeecity [bootleg compilation]/1.41. Bladee - Butterfly (ft. Thaiboy Digital).mp3
+42:Bladee/Bladeecity [bootleg compilation]/1.42. Bladee - Kiss Of Death (ft. Uli K).mp3
+43:Bladee/Bladeecity [bootleg compilation]/1.43. Bladee - Missing Person.mp3
+44:Bladee/Bladeecity [bootleg compilation]/1.44. Bladee - Cold.mp3
+45:Bladee/Bladeecity [bootleg compilation]/1.45. Bladee - Made Of Glass (ft. Thaiboy Digital).mp3
+46:Bladee/Bladeecity [bootleg compilation]/1.46. Bladee - MJ (ft. Yung Lean).mp3
+47:Bladee/Bladeecity [bootleg compilation]/1.47. Bladee - Frozen 2 (ft. DJ Kenn, Thaiboy Digital & ECCO2K).mp3
+48:Bladee/Bladeecity [bootleg compilation]/1.48. Bladee - Facetime.mp3
+49:Bladee/Bladeecity [bootleg compilation]/1.49. Bladee - 50SACINMYSOCIDGAF (ft. Yung Lean).mp3
+50:Bladee/Bladeecity [bootleg compilation]/1.50. Bladee - Who's Going To Find Me Tonight.mp3
+51:Bladee/Bladeecity [bootleg compilation]/1.51. Bladee - Dead Inside Dark Outside (ft. ECCO2k).mp3
+52:Bladee/Bladeecity [bootleg compilation]/1.52. Bladee - It Suxx.mp3
+53:Bladee/Bladeecity [bootleg compilation]/1.53. Bladee - Faceless (ft. Kane Grocerys).mp3
+54:Bladee/Bladeecity [bootleg compilation]/1.54. Bladee - Destroy Me.mp3
+55:Bladee/Bladeecity [bootleg compilation]/1.55. Bladee - Plastic Surgery (ft. ECCO2K).mp3
+56:Bladee/Bladeecity [bootleg compilation]/1.56. Bladee - Gotham City (ft. Yung Lean).mp3
+57:Bladee/Bladeecity [bootleg compilation]/1.57. Bladee - Insect.mp3
+58:Bladee/Bladeecity [bootleg compilation]/1.58. Bladee - #18.mp3
+59:Bladee/Bladeecity [bootleg compilation]/1.59. Bladee - 1s (ft. Kane Grocerys).mp3
+60:Bladee/Bladeecity [bootleg compilation]/1.60. Bladee - Frosty The Snowman.mp3
+61:Bladee/Bladeecity [bootleg compilation]/1.61. Bladee - Wallet Won't Fold.mp3
+62:Bladee/Bladeecity [bootleg compilation]/1.62. Bladee - I'm Not Tired.mp3
+63:Bladee/Bladeecity [bootleg compilation]/1.63. Bladee - Til I Die.mp3
+64:Bladee/Bladeecity [bootleg compilation]/1.64. Bladee - FML.mp3
+65:Bladee/Bladeecity [bootleg compilation]/1.65. Bladee - Cover Up.mp3
+66:Bladee/Bladeecity [bootleg compilation]/1.66. Bladee - Sesame Street.mp3
+67:Bladee/Bladeecity [bootleg compilation]/1.67. Bladee - I.E.E..mp3
+68:Bladee/Bladeecity [bootleg compilation]/1.68. Bladee - Smile.mp3
+69:Bladee/Bladeecity [bootleg compilation]/1.69. Bladee - TRIAL.mp3
+70:Bladee/Bladeecity [bootleg compilation]/1.70. Bladee - SENTENCE.mp3
+71:Bladee/Bladeecity [bootleg compilation]/1.71. Bladee - Doorman.mp3
+72:Bladee/Bladeecity [bootleg compilation]/1.72. Bladee - I Chose To Be This Way.mp3
+73:Bladee/Bladeecity [bootleg compilation]/1.73. Bladee - Trash Star.mp3
+74:Bladee/Bladeecity [bootleg compilation]/1.74. Bladee - All I Want.mp3
+75:Bladee/Bladeecity [bootleg compilation]/1.75. Bladee - Apple.mp3
+76:Bladee/Bladeecity [bootleg compilation]/1.76. Bladee - Vanilla Sky (ft. ECCO2k).mp3
+77:Bladee/Bladeecity [bootleg compilation]/1.77. Bladee - Birdbath.mp3
+78:Bladee/Bladeecity [bootleg compilation]/1.78. Bladee - Girls just want to have fun (ft. Ecco2K).mp3
+79:Bladee/Bladeecity [bootleg compilation]/1.79. Bladee - Undergone.mp3
+80:Bladee/Bladeecity [bootleg compilation]/2.01. Yung Lean - Nitevision.mp3
+81:Bladee/Bladeecity [bootleg compilation]/2.02. Yung Lean - Heal You -- Bladerunner.mp3
+82:Bladee/Bladeecity [bootleg compilation]/2.03. Yung Lean - Plastic Boy.mp3
+83:Bladee/Bladeecity [bootleg compilation]/2.04. Bladee - Diamonds (ft. Black Kray and Thaiboy Digital).mp3
+84:Bladee/Bladeecity [bootleg compilation]/2.05. Bladee - Ice Floors (ft. Xavier Wulf).mp3
+85:Bladee/Bladeecity [bootleg compilation]/2.06. Bladee - Buildings (ft. Yung Lean and Thaiboy Digital).mp3
+86:Bladee/Bladeecity [bootleg compilation]/2.07. Bladee - Snowmen (ft. Xavier Wulf and ECCO2K).mp3
+87:Bladee/Bladeecity [bootleg compilation]/2.08. Bladee - Soar Loser (ft. Prada Mane).mp3
+88:Bladee/Bladeecity [bootleg compilation]/2.09. Bladee - Dont Want (ft. Adamn Killa).mp3
+89:Bladee/Bladeecity [bootleg compilation]/2.10. Bladee - 2 tHe StArZ (ft. Thaiboy Digital).mp3
+90:Bladee/Bladeecity [bootleg compilation]/2.11. Bladee - 7 Roses (ft. Black Kray).mp3
+91:Bladee/Bladeecity [bootleg compilation]/2.12. Bladee - No Lo Siento (ft. Blaze Kidd).mp3
+92:Bladee/Bladeecity [bootleg compilation]/2.13. Bladee - Gtblessgo (ft. Thaiboy Digital).mp3
+93:Bladee/Bladeecity [bootleg compilation]/2.14. Bladee - Party W Me (ft. Virus).mp3
+94:Bladee/Bladeecity [bootleg compilation]/2.15. Bladee - Hottest In The City (ft. Capo, Black Kray, Justo and Seeda).mp3
+95:Bladee/Bladeecity [bootleg compilation]/2.16. Bladee - Dont Dance (ft. Thaiboy Digital).mp3
+96:Bladee/Bladeecity [bootleg compilation]/2.17. Bladee - Tokyo Drift (ft. Yung Lean, MonyHorse, PETZ and Junkman).mp3
+97:Bladee/Bladeecity [bootleg compilation]/2.18. Bladee - Playin (ft. Adamn Killa).mp3
+98:Bladee/Bladeecity [bootleg compilation]/2.19. Bladee - Visa (ft. Thaiboy Digital and ECCO2K).mp3
+99:Bladee/Bladeecity [bootleg compilation]/2.20. Bladee - Cero Miedo (ft. Uli K and Blaze Kidd).mp3
+100:Bladee/Bladeecity [bootleg compilation]/2.21. Bladee - Never Coming Down (ft. Yung God).mp3
+101:Bladee/Bladeecity [bootleg compilation]/2.22. Bladee - Like How I Trap (ft. RahnRahn $plash).mp3
+102:Bladee/Bladeecity [bootleg compilation]/2.23. Bladee - Energy (ft. Yung Lean).mp3
+103:Bladee/Bladeecity [bootleg compilation]/2.24. Bladee - Bussin (ft. RahnRahn $plash).mp3
+104:Bladee/Bladeecity [bootleg compilation]/2.25. Yung Lean - Highway Patrol.mp3
+105:Bladee/Bladeecity [bootleg compilation]/2.26. Yung Lean - Hocus Pocus.mp3
+106:Bladee/Bladeecity [bootleg compilation]/2.27. Bladee - Lie 2 Me (ft. Thaiboy Digital).mp3
+107:Bladee/Bladeecity [bootleg compilation]/2.28. Bladee - Pearl Fountain (ft. Yung Lean and Black Kray).mp3
+108:Bladee/Bladeecity [bootleg compilation]/2.29. Bladee - Man In The Mirror (ft. CHXPO).mp3
+109:Bladee/Bladeecity [bootleg compilation]/2.30. Bladee - Hennessy & Sailor Moon (ft. Yung Lean).mp3
+110:Bladee/Bladeecity [bootleg compilation]/2.31. Bladee - Head 2 Toe (ft. Yung Lean).mp3
+111:Bladee/Bladeecity [bootleg compilation]/2.32. Bladee - Your Problem (ft. Chxpo).mp3
+112:Bladee/Bladeecity [bootleg compilation]/2.33. Bladee - #iwantitall (ft. Cartier'GOD).mp3
+113:Bladee/Bladeecity [bootleg compilation]/2.34. Bladee - Bloodshed Pt. 2 (ft. Uli K).mp3
+114:Bladee/Bladeecity [bootleg compilation]/2.35. Bladee - Here x Now (ft. Uli K).mp3
+115:Bladee/Bladeecity [bootleg compilation]/2.36. Bladee - Can't Judge (ft. 10cellphones).mp3
+116:Bladee/Bladeecity [bootleg compilation]/2.37. Bladee - 10K Froze (ft. D33J, Yung Lean & Killavesi).mp3
+117:Bladee/Bladeecity [bootleg compilation]/2.38. Bladee - Money in Motion (ft. Cartier'GOD).mp3
+118:Bladee/Bladeecity [bootleg compilation]/2.39. Bladee - Red Velvet (ft. Yung Lean).mp3
+119:Bladee/Bladeecity [bootleg compilation]/2.40. Bladee - Perfect Violation (ft. Varg).mp3
+120:Bladee/Bladeecity [bootleg compilation]/2.41. Bladee - Do You Love Me (ft. CHXPO).mp3
+121:Bladee/Bladeecity [bootleg compilation]/2.42. Bladee - Famous (ft. Black Kray, Kane Grocerys & Yung Lean).mp3
+122:Bladee/Bladeecity [bootleg compilation]/2.43. Bladee - #LetMeGo (ft. Cartier'GOD).mp3
+123:Bladee/Bladeecity [bootleg compilation]/2.44. Bladee - Bentley (ft. Thaiboy Digital).mp3
+124:Bladee/Bladeecity [bootleg compilation]/2.45. Bladee - Legendary Member (ft. Thaiboy Digital, Ecco2k & Yung Lean).mp3
+125:Bladee/Bladeecity [bootleg compilation]/2.46. Bladee - #KILOS (ft. DJ Nate & Cartier'GOD).mp3
+126:Bladee/Bladeecity [bootleg compilation]/2.47. Bladee - Blue (ft. Black Kray).mp3
+127:Bladee/Bladeecity [bootleg compilation]/2.48. Bladee - Love Goes On (Palmistry Remix) (ft. Hannah Diamond).mp3
+128:Bladee/Bladeecity [bootleg compilation]/2.49. Bladee - Opium Dreams (ft. Yung Lean).mp3
 playlist_end
